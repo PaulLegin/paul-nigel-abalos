@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Portfolio of Paul Nigel S. Abalos, DIT — Full-Stack Web Developer, IT Educator, and Researcher. Builder of real-time sports PWAs, custom logistics, and community web systems.">
-  <meta name="keywords" content="Paul Nigel S. Abalos, DIT, Full-Stack Developer, Web Developer, PHP, MySQL, JavaScript, PWA, University of the Cordilleras, Pangasinan State University">
+  <meta name="description" content="Portfolio of Paul Nigel S. Abalos, DIT — Full-Stack Web Developer, IT Educator, and Researcher. Builder of multi-campus Laravel systems, real-time sports PWAs, custom logistics, and community web applications.">
+  <meta name="keywords" content="Paul Nigel S. Abalos, DIT, Full-Stack Developer, Web Developer, PHP, Laravel, MySQL, JavaScript, PWA, University of the Cordilleras, Pangasinan State University">
   <meta name="author" content="Paul Nigel S. Abalos, DIT">
 
   <!-- Canonical URL -->
@@ -186,14 +186,14 @@
             </div>
             <div class="col-6 col-sm-3">
               <div class="metric-card">
-                <span class="metric-val">4+</span>
+                <span class="metric-val">5+</span>
                 <span class="metric-label">Real-World Systems Built</span>
               </div>
             </div>
             <div class="col-6 col-sm-3">
               <div class="metric-card">
                 <span class="metric-val">Full-Stack</span>
-                <span class="metric-label">PHP, MySQL &amp; Vanilla JS</span>
+                <span class="metric-label">PHP, Laravel, MySQL &amp; JS</span>
               </div>
             </div>
             <div class="col-6 col-sm-3">
@@ -355,6 +355,60 @@
         </div>
 
         <div class="row g-4">
+          <!-- Flagship Latest Project: PSU e-TrACE Mo -->
+          <div class="col-12 d-flex">
+            <article class="project-bento-card featured-wide w-100">
+              <div class="project-preview-wrap featured-banner-wrap">
+                <img src="assets/img/projects/psuetracemo.png" alt="PSU e-TrACE Mo Electronic Alumni Tracer System Banner" class="project-preview-img featured-banner-img">
+                <div class="featured-banner-meta d-none d-lg-flex">
+                  <span><i class="bi bi-layers text-brand me-1"></i>Laravel 12 + Sanctum</span>
+                  <span><i class="bi bi-shield-check text-brand me-1"></i>RA 10173 Privacy</span>
+                  <span><i class="bi bi-check2-circle text-brand me-1"></i>PHPUnit + Playwright</span>
+                </div>
+                <div class="project-overlay">
+                  <span class="badge-status"><span class="status-dot"></span> Live Web Platform</span>
+                </div>
+              </div>
+              <div class="project-bento-body">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+                  <div class="project-category">Institutional Laravel 12 Platform &bull; Latest Release</div>
+                  <div class="project-role-chip"><i class="bi bi-person-gear"></i> Full-Stack Developer &amp; Systems Architect</div>
+                </div>
+                <h3 class="project-bento-title">PSU e-TrACE Mo <span class="project-subtitle-inline">— Alumni Career &amp; Employment Tracer System</span></h3>
+                
+                <div class="project-narrative-flow">
+                  <div class="narrative-row">
+                    <span class="narrative-label">Problem:</span> Multi-campus alumni tracking across Pangasinan State University relied on disconnected Google Forms and spreadsheets, leading to fragmented graduate records, duplicate entries, inconsistent address data, and manual CHED Graduate Tracer Study (GTS) reporting.
+                  </div>
+                  <div class="narrative-row">
+                    <span class="narrative-label">Solution:</span> Engineered a multi-campus Laravel 12 web platform, PWA, and Sanctum REST API (<code>/api/v1</code>) with a multi-step CHED GTS form, dynamic RBAC and campus/college/program scoping, walk-in QR posters with instant Registrar confirmation slips, a 2-step AJAX-chunked CSV importer, and an RA 10173 privacy-aware Leaflet workplace map.
+                  </div>
+                  <div class="narrative-row">
+                    <span class="narrative-label">Impact:</span> Unifies multi-campus graduate tracing, SSAA approval queues, Chart.js employability analytics, and DomPDF official CHED reports with auto-populated signatory blocks into a scalable institutional platform verified by PHPUnit, Playwright E2E, and Axe-Core accessibility tests.
+                  </div>
+                </div>
+
+                <div class="key-feats featured-feats-grid">
+                  <div class="feat-item"><i class="bi bi-check2 text-brand"></i> Dynamic Multi-Campus RBAC, Designations &amp; Data Scoping</div>
+                  <div class="feat-item"><i class="bi bi-check2 text-brand"></i> RA 10173 Anonymized Public &amp; Staff Workplace Map (Clusters + Heatmap)</div>
+                  <div class="feat-item"><i class="bi bi-check2 text-brand"></i> Walk-In Campus QR Posters, Auto-Save Drafts &amp; 2-Step CSV Importer</div>
+                  <div class="feat-item"><i class="bi bi-check2 text-brand"></i> Chart.js CHED Analytics, DomPDF Reports &amp; Sanctum REST API v1</div>
+                </div>
+                <div class="tech-tags">
+                  <span>Laravel 12</span><span>PHP 8.2+</span><span>MySQL</span><span>Sanctum API</span><span>Leaflet</span><span>Chart.js</span><span>DomPDF</span><span>Bootstrap 5</span><span>Tailwind CSS</span><span>PWA</span><span>Playwright</span><span>PHPUnit</span>
+                </div>
+                <div class="project-bento-footer mt-auto pt-3 d-flex gap-2">
+                  <button type="button" class="btn btn-sm btn-brand flex-grow-1" data-bs-toggle="modal" data-bs-target="#modalPsuEtraceMo">
+                    <i class="bi bi-code-square me-1"></i>System Details
+                  </button>
+                  <a href="https://psuetracemo.unaux.com" target="_blank" rel="noopener" class="btn btn-sm btn-outline-light" title="Visit Live Platform">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>Live
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
           <!-- Project 1: PickleDink -->
           <div class="col-lg-6 col-12 d-flex">
             <article class="project-bento-card w-100">
@@ -578,12 +632,12 @@
                 <h4>Full-Stack &amp; Web Development</h4>
               </div>
               <ul class="skill-list">
-                <li><strong>PHP 8+ &amp; Modern OOP</strong> (MVC patterns, structured programming)</li>
-                <li><strong>JavaScript (ES6+)</strong> (Vanilla JS, DOM API, Async/Await)</li>
-                <li><strong>RESTful API Architecture</strong> (JSON endpoints, webhook listeners)</li>
-                <li><strong>Responsive Frontends</strong> (Bootstrap 5, Semantic HTML5, Modern CSS)</li>
-                <li><strong>Single-Page Kiosks &amp; PWAs</strong> (Service Workers, offline caching)</li>
-                <li><strong>AJAX &amp; Dynamic UI State</strong> (Zero-reload reactive user interfaces)</li>
+                <li><strong>PHP 8+ &amp; Laravel 12</strong> (MVC, Service Layer, Eloquent ORM, Blade)</li>
+                <li><strong>JavaScript (ES6+)</strong> (Vanilla JS, DOM API, Async/Await, Vite)</li>
+                <li><strong>RESTful API Architecture</strong> (Laravel Sanctum, JSON endpoints, webhooks)</li>
+                <li><strong>Responsive Frontends</strong> (Bootstrap 5, Tailwind CSS, Semantic HTML5)</li>
+                <li><strong>Single-Page Kiosks &amp; PWAs</strong> (Service Workers, offline caching, drafts)</li>
+                <li><strong>AJAX &amp; Dynamic UI State</strong> (Chunked uploads, zero-reload interfaces)</li>
               </ul>
             </div>
           </div>
@@ -617,8 +671,8 @@
                 <li><strong>Payment Gateways</strong> (PayMongo, Revolut Pay, QR payments)</li>
                 <li><strong>OCR &amp; Document Parsing</strong> (OCR.space document extraction)</li>
                 <li><strong>Transactional Email Services</strong> (Brevo / Sendinblue REST API)</li>
-                <li><strong>Hardware &amp; Browser APIs</strong> (Web Speech TTS, jsQR camera scanner)</li>
-                <li><strong>Mapping &amp; Geocoding</strong> (Leaflet, OpenStreetMap)</li>
+                <li><strong>Browser, PDF &amp; QR Tools</strong> (DomPDF, Web Speech TTS, jsQR / QRCode, Cropper.js)</li>
+                <li><strong>Mapping &amp; Visualization</strong> (Leaflet, MarkerCluster/Heat, OpenStreetMap, Chart.js)</li>
                 <li><strong>Webhook Verification</strong> (Payload security &amp; event validation)</li>
               </ul>
             </div>
@@ -632,12 +686,12 @@
                 <h4>Testing &amp; Developer Tools</h4>
               </div>
               <ul class="skill-list">
-                <li><strong>Playwright</strong> (Automated end-to-end regression testing)</li>
+                <li><strong>Playwright &amp; PHPUnit</strong> (Automated E2E, feature, and policy testing)</li>
                 <li><strong>Axe-Core</strong> (Automated WCAG accessibility audits)</li>
                 <li><strong>Version Control</strong> (Git, GitHub, multi-branch workflows)</li>
-                <li><strong>Local Environments &amp; Servers</strong> (Apache, XAMPP, environment config)</li>
-                <li><strong>Performance Profiling</strong> (Lighthouse audits, asset optimization)</li>
-                <li><strong>Application Hardening</strong> (CSRF tokens, secure session management)</li>
+                <li><strong>Local Environments &amp; Servers</strong> (Apache, XAMPP, Composer, environment config)</li>
+                <li><strong>Performance Profiling</strong> (Lighthouse audits, indexing, asset optimization)</li>
+                <li><strong>Application Hardening</strong> (Dynamic RBAC, CSRF tokens, audit logs, secure sessions)</li>
               </ul>
             </div>
           </div>
@@ -948,6 +1002,112 @@
   <!-- ========================================================================= -->
   <!-- PROJECT DETAILS MODALS                                                    -->
   <!-- ========================================================================= -->
+
+  <!-- Modal 0: PSU e-TrACE Mo Details -->
+  <div class="modal fade case-study-modal" id="modalPsuEtraceMo" tabindex="-1" aria-labelledby="modalPsuEtraceMoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <div class="d-flex align-items-center flex-wrap gap-2">
+            <span class="badge-tech-pill success"><i class="bi bi-mortarboard-fill"></i> Institutional Laravel 12 System</span>
+            <span class="badge-tech-pill cyan"><i class="bi bi-shield-lock-fill"></i> RA 10173 Privacy-Aware PWA</span>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body pt-3 pb-4">
+          <div class="case-study-hero">
+            <img src="assets/img/projects/psuetracemo.png" alt="PSU e-TrACE Mo Official System Banner" class="case-study-banner banner-contain">
+            <div class="case-study-title-wrap">
+              <h2 class="modal-title h4 fw-bold" id="modalPsuEtraceMoLabel">PSU e-TrACE Mo: Electronic Tracer for Alumni Career &amp; Employment Monitoring</h2>
+              <p class="case-hero-desc mb-0">A multi-campus institutional alumni tracer, workplace mapping, and CHED reporting system engineered for Pangasinan State University using Laravel 12, MySQL, Leaflet, Chart.js, and DomPDF.</p>
+            </div>
+          </div>
+
+          <div class="row g-4 mt-2">
+            <div class="col-lg-8">
+              <div class="case-block">
+                <h4 class="case-heading"><i class="bi bi-info-circle text-brand me-2"></i> Problem &amp; Institutional Context</h4>
+                <p>
+                  Tracking graduate employability across multiple university campuses using standalone Google Forms and spreadsheets created fragmented data, inconsistent spelling of degree programs and addresses, duplicate graduate records, and heavy manual consolidation for CHED Graduate Tracer Study (GTS) reporting. I architected <strong>PSU e-TrACE Mo</strong> as a unified, zero-hardcoding institutional platform where campuses, colleges, programs, personnel designations, and permissions are fully manageable while protecting alumni personal data under RA 10173 (Data Privacy Act of 2012).
+                </p>
+              </div>
+
+              <div class="case-block mt-4">
+                <h4 class="case-heading"><i class="bi bi-cpu text-brand me-2"></i> Key Features &amp; Engineering Architecture</h4>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="arch-box">
+                      <h6>Dynamic Multi-Campus RBAC &amp; Scoping</h6>
+                      <p>Decouples staff accounts, editable PSU designations, granular permissions, and multi-target data scopes (<code>university</code>, <code>campus</code>, <code>college</code>, <code>campus_program</code>) enforced server-side via <code>ScopeFilterService</code> across Web and API routes.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="arch-box">
+                      <h6>CHED GTS Form, Walk-In QR &amp; CSV Importer</h6>
+                      <p>Mobile-first multi-step tracer form with PSU Student ID campus auto-detection, searchable catalogs of 2,430 PH schools and 343 degree programs, <code>localStorage</code> auto-save drafts, printable A4 walk-in QR posters with instant Registrar confirmation slips, and an AJAX-chunked 2-step CSV column-mapper for legacy Google Forms.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="arch-box">
+                      <h6>Privacy-Aware Workplace Map &amp; Analytics</h6>
+                      <p>Interactive Leaflet map with <code>Leaflet.markercluster</code> and <code>Leaflet.heat</code> powered by pre-seeded PSGC/ISO-3166 centroids and a persistent <code>geocode_cache</code>. Public visitors see anonymized city/country headcounts only, while scoped staff access Chart.js dashboards and DomPDF official CHED reports with signatory blocks.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="arch-box">
+                      <h6>Sanctum REST API v1 &amp; Automated QA</h6>
+                      <p>A shared Laravel Service Layer powers both Blade/PWA views and versioned <code>/api/v1</code> Sanctum token endpoints for future mobile clients, validated with PHPUnit 11 feature/policy tests, Playwright desktop/mobile E2E specs, and Axe-Core WCAG accessibility audits.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-block mt-4">
+                <h4 class="case-heading"><i class="bi bi-shield-check text-success me-2"></i> Security &amp; RA 10173 Privacy Controls</h4>
+                <p>
+                  Implements versioned RA 10173 privacy consent logging, server-side scope checks to guard against cross-campus IDOR access, authenticated avatar media endpoints (preventing unauthenticated scraping), immutable audit logs on approvals and exports, endpoint throttling, and zero-SMTP password recovery via one-time recovery codes and 30-minute admin-issued reset links.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="case-sidebar">
+                <div class="sidebar-block">
+                  <h6>My Role</h6>
+                  <p class="sidebar-status-desc mb-0"><strong>Full-Stack Developer &amp; Systems Architect</strong></p>
+                </div>
+
+                <div class="sidebar-block mt-3">
+                  <h6>Tech Stack</h6>
+                  <ul class="sidebar-list">
+                    <li><span>Architecture:</span> Laravel 12 MVC + Service Layer + PWA</li>
+                    <li><span>Backend:</span> PHP 8.2+, Laravel Sanctum API v1</li>
+                    <li><span>Database:</span> MySQL / MariaDB (Indexed Normalized Schema)</li>
+                    <li><span>Frontend:</span> Blade, Bootstrap 5, Tailwind CSS, Vite, Vanilla JS</li>
+                    <li><span>Maps &amp; Charts:</span> Leaflet (MarkerCluster &amp; Heat), Chart.js</li>
+                    <li><span>Exports &amp; Media:</span> DomPDF, QRCode, Cropper.js</li>
+                    <li><span>Testing &amp; QA:</span> PHPUnit 11, Playwright E2E, Axe-Core</li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-block mt-3">
+                  <h6>Status</h6>
+                  <p class="sidebar-status-desc mb-0">Deployed live for multi-campus alumni tracing and administrative demonstrations.</p>
+                </div>
+
+                <div class="d-grid gap-2 mt-4">
+                  <a href="https://psuetracemo.unaux.com" target="_blank" rel="noopener" class="btn btn-brand">
+                    <i class="bi bi-box-arrow-up-right me-2"></i>Launch PSU e-TrACE Mo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Modal 1: PickleDink Details -->
   <div class="modal fade case-study-modal" id="modalPickleDink" tabindex="-1" aria-labelledby="modalPickleDinkLabel" aria-hidden="true">
